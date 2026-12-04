@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Parinitha! 👋
 
-<!--
-**Parinipeyyala/Parinipeyyala** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student  
+💻 Aspiring Software Developer | Java Developer | Web Development Enthusiast
 
-Here are some ideas to get you started:
+## About Me
+- 🌱 Currently improving my skills in Java, React.js, JavaScript and SQL.
+- 💡 Interested in building practical software applications.
+- 🚀 Developer of **AI Study Builder**, an intelligent study and exam preparation application.
+- 🎯 Preparing for software development internships.
+- 📚 Always learning and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- **Programming:** Java, JavaScript (Basic)
+- **Frontend:** HTML, CSS, React.js
+- **Database:** MySQL, SQL
+- **Tools:** Git, GitHub, VS Code
+- **Other:** PDF.js, LocalStorage
+
+## Featured Project
+
+### 📚 AI Study Builder
+An intelligent personalized learning and exam preparation system built using React.js and Vite.
+
+**Features:**
+- Smart study notes and summaries
+- Flashcards and practice quizzes
+- Question generation
+- PDF material upload and reading
+- Study planning and revision tools
+- Progress tracking
+
+🔗 [View Project on GitHub](https://github.com/Parinipeyyala/AI-Study-Builder)
+
+## Certifications
+- Java Full Stack Development
+- Generative AI – Google Skills
+
+## Connect With Me
+📧 Email: peyyalaparinitha@gmail.com  
+🐙 GitHub: [Parinipeyyala](https://github.com/Parinipeyyala)
+
+---
+⭐ Thanks for visiting my profile!
