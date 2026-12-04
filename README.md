@@ -31,7 +31,11 @@ An intelligent personalized learning and exam preparation system built using Rea
 - Progress tracking
 
 🔗 [View Project on GitHub](https://github.com/Parinipeyyala/AI-Study-Builder)
+## 📊 GitHub Statistics
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Parinipeyyala&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Parinipeyyala&layout=compact&theme=tokyonight)
 ## Certifications
 - Java Full Stack Development
 - Generative AI – Google Skills
